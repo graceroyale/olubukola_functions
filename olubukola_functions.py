@@ -26,3 +26,4 @@ def print_school():
     return f"The name of your school is {school_name}, and you are in {level}."
 print(print_school())
 
+#Ready for submission!
